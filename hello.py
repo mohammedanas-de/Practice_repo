@@ -1,11 +1,10 @@
 import random 
-secret = random.randint(1,10)
-guess = int(input("Guess a number between 1-10: "))
 
-if guess == secret:
-	print("You guessed it right!!")
-else:
-	print("Better luck next time, the number was ", secret)
-	
+question = True
+answer = ["yes", "no", "its ok", "better luck next time", "nothing to worry", "Stay strong"]
 
-
+while question:
+	problem = input("Ask me a question: ")
+	if problem.lower() == exit()
+	else: 
+		print(random.choice(answer))
